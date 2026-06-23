@@ -1,0 +1,407 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --surface: #111827;
+  --card: oklch(1 0 0);
+  --primary-text: #FFFFFF;
+  --secondary-text: #CBD5E1;
+  --primary-accent: #F97316;
+  --accent-hover: #EA580C;
+  --success: #22C55E;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--primary-text);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-space-grotesk), var(--font-inter), Arial, Helvetica,
+    sans-serif;
+}
+
+::selection {
+  background: var(--primary-accent);
+  color: #ffffff;
+}
+
+/* HeroSection.tsx */
+.ry-stat-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ry-stat-card::before {
+  content: "";
+  position: absolute;
+  inset: -60%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 120deg,
+    rgba(249, 115, 22, 0.7) 155deg,
+    rgba(34, 197, 94, 0.5) 190deg,
+    transparent 245deg,
+    transparent 360deg
+  );
+  animation: ry-stat-border-spin 10s linear infinite;
+  opacity: 0.48;
+}
+
+.ry-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 18px 44px rgba(0, 0, 0, 0.32),
+    0 0 26px rgba(249, 115, 22, 0.12);
+}
+
+.ry-stat-card:hover::before {
+  opacity: 0.9;
+}
+
+.ry-stat-card-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 21px;
+  background: linear-gradient(
+    180deg,
+    rgba(17, 24, 39, 0.92),
+    rgba(22, 31, 42, 0.84)
+  );
+  padding: 20px;
+  backdrop-filter: blur(16px);
+}
+
+@keyframes ry-stat-border-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* HeroSection.tsx */
+
+/* DualValueSection.tsx */
+.ry-value-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.ry-value-card::before {
+  content: "";
+  position: absolute;
+  inset: -65%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 115deg,
+    rgba(249, 115, 22, 0.62) 150deg,
+    rgba(34, 197, 94, 0.42) 190deg,
+    transparent 245deg,
+    transparent 360deg
+  );
+  animation: ry-value-border-spin 12s linear infinite;
+  opacity: 0.34;
+}
+
+.ry-value-card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.35),
+    0 0 32px rgba(249, 115, 22, 0.12);
+}
+
+.ry-value-card:hover::before {
+  opacity: 0.75;
+}
+
+.ry-value-card-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 27px;
+  background:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.1), transparent 34%),
+    linear-gradient(180deg, rgba(17, 24, 39, 0.94), rgba(22, 31, 42, 0.88));
+  padding: 28px;
+  backdrop-filter: blur(18px);
+}
+
+@media (min-width: 640px) {
+  .ry-value-card-inner {
+    padding: 34px;
+  }
+}
+
+@keyframes ry-value-border-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ry-value-card::before {
+    animation: none;
+  }
+}
+/* DualValueSection.tsx */
+
+/* HowItWorksSection.tsx */
+
+.ry-process-path {
+  animation: ry-process-dash 18s linear infinite;
+}
+
+.ry-process-path-delay {
+  animation-delay: 1.5s;
+}
+
+@keyframes ry-process-dash {
+  to {
+    stroke-dashoffset: -180;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ry-process-path {
+    animation: none;
+  }
+}
+/* HowItWorksSection.tsx */
+
+/* PromotionPackagesSection.tsx */
+.ry-package-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  transition: transform 0.32s ease, box-shadow 0.32s ease;
+}
+
+.ry-package-card::before {
+  content: "";
+  position: absolute;
+  inset: -65%;
+  opacity: 0;
+  transition: opacity 0.32s ease;
+}
+
+.ry-package-card--prime::before,
+.ry-package-card--vip::before {
+  animation: ry-package-spin 12s linear infinite;
+}
+
+.ry-package-card--prime::before {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 115deg,
+    rgba(34, 197, 94, 0.5) 150deg,
+    rgba(249, 115, 22, 0.45) 190deg,
+    transparent 245deg,
+    transparent 360deg
+  );
+  opacity: 0.38;
+}
+
+.ry-package-card--vip::before {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 110deg,
+    rgba(249, 115, 22, 0.78) 155deg,
+    rgba(34, 197, 94, 0.35) 195deg,
+    transparent 250deg,
+    transparent 360deg
+  );
+  opacity: 0.48;
+}
+
+.ry-package-card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 22px 55px rgba(0, 0, 0, 0.32),
+    0 0 28px rgba(249, 115, 22, 0.1);
+}
+
+.ry-package-card:hover::before {
+  opacity: 0.85;
+}
+
+.ry-package-card--free:hover::before {
+  opacity: 0;
+}
+
+.ry-package-card-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 27px;
+  background: linear-gradient(
+    180deg,
+    rgba(17, 24, 39, 0.95),
+    rgba(22, 31, 42, 0.88)
+  );
+  padding: 24px;
+}
+
+@media (min-width: 640px) {
+  .ry-package-card-inner {
+    padding: 28px;
+  }
+}
+
+@keyframes ry-package-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ry-package-card--prime::before,
+  .ry-package-card--vip::before {
+    animation: none;
+  }
+}
+/* PromotionPackagesSection.tsx */
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
