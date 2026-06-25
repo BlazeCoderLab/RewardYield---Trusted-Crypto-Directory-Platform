@@ -26,7 +26,7 @@ const testimonials = [
     initials: "AR",
     result: "15x Traffic",
     quote:
-      "RewardYield brought 15x more traffic to my faucet site in the first month. The VIP placement is a game-changer.",
+      "RewardYield brought 15x more traffic to my faucet site in the first month. The Supernova placement is a game-changer.",
     accent: "orange",
   },
   {

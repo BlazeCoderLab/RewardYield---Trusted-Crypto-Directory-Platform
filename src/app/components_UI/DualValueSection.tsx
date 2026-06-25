@@ -23,7 +23,7 @@ const ownerFeatures = [
   },
   {
     icon: Star,
-    text: "VIP & Prime promotion slots for premium exposure",
+    text: "Supernova & Nebula promotion slots for premium exposure",
   },
   {
     icon: BarChart3,
@@ -34,7 +34,7 @@ const ownerFeatures = [
 const userFeatures = [
   {
     icon: ShieldCheck,
-    text: "1,000+ verified websites across 5 categories",
+    text: "1,000+ verified websites across multiple categories",
   },
   {
     icon: Users,
@@ -112,8 +112,8 @@ export default function DualValueSection() {
                   const Icon = feature.icon;
 
                   return (
-                    <div key={feature.text} className="flex items-start gap-3">
-                      <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#161F2A]">
+                    <div key={feature.text} className="flex items-center gap-3">
+                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-[#F97316]/20 bg-[#F97316]/10">
                         <Icon className="h-4 w-4 text-[#F97316]" />
                       </div>
                       <p className="text-sm leading-7 text-[#CBD5E1]">
@@ -127,7 +127,7 @@ export default function DualValueSection() {
               <div className="mt-8">
                 <Link
                   href="/add-website"
-                  className="group/btn inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#F97316] px-6 py-4 text-sm font-bold text-white shadow-[0_0_30px_rgba(249,115,22,0.22)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C] hover:shadow-[0_0_42px_rgba(249,115,22,0.38)] sm:w-auto"
+                  className="group/btn inline-flex w-full items-center justify-center text-center gap-2 rounded-2xl bg-[#F97316] px-6 py-4 text-sm font-bold text-white shadow-[0_0_30px_rgba(249,115,22,0.22)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C] hover:shadow-[0_0_42px_rgba(249,115,22,0.38)] sm:w-auto"
                 >
                   <Rocket className="h-5 w-5 transition-transform duration-300 group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
                   Add Your Website Now
@@ -162,7 +162,7 @@ export default function DualValueSection() {
               </h3>
 
               <p className="mt-5 text-base leading-8 text-[#CBD5E1]">
-                Tired of wasting time on scams and dead sites? RewardYield
+                Tired of wasting time on scams and dead sites? Or maybe you just don't know where to start? RewardYield
                 community reviews, ratings, and reports help you find the most
                 trusted and rewarding platforms faster.
               </p>
@@ -172,8 +172,8 @@ export default function DualValueSection() {
                   const Icon = feature.icon;
 
                   return (
-                    <div key={feature.text} className="flex items-start gap-3">
-                      <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#161F2A]">
+                    <div key={feature.text} className="flex items-center gap-3">
+                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-[#22C55E]/20 bg-[#22C55E]/10">
                         <Icon className="h-4 w-4 text-[#22C55E]" />
                       </div>
                       <p className="text-sm leading-7 text-[#CBD5E1]">
@@ -187,7 +187,7 @@ export default function DualValueSection() {
               <div className="mt-8">
                 <Link
                   href="/explore"
-                  className="group/btn inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-white/10 bg-[#111827] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/45 hover:bg-[#161F2A] hover:text-[#F97316] sm:w-auto"
+                  className="group/btn inline-flex w-full items-center justify-center text-center gap-2 rounded-2xl border border-white/10 bg-[#111827] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/45 hover:bg-[#161F2A] hover:text-[#F97316] sm:w-auto"
                 >
                   <Search className="h-5 w-5 transition-transform duration-300 group-hover/btn:scale-110" />
                   Explore the Directory

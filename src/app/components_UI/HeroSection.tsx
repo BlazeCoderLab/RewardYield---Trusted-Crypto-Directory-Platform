@@ -53,7 +53,7 @@ export default function HeroSection() {
                
                 <div className="relative z-10 max-w-[700px]">
                   
-                    <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#F97316]/25 bg-[#111827]/80 px-4 py-2 text-sm font-semibold text-[#CBD5E1] backdrop-blur-xl">
+                    <div className="mb-5 inline-flex items-center text-center gap-2 rounded-full border border-[#F97316]/25 bg-[#111827]/80 px-4 py-2 text-sm font-semibold text-[#CBD5E1] backdrop-blur-xl">
                         <span className="h-2.5 w-2.5 rounded-full bg-[#22C55E] shadow-[0_0_16px_rgba(34,197,94,0.9)]" />
                         Trusted & Verified Crypto Websites Listing
                         <Sparkles className="h-4 w-4 text-[#F97316]" />
@@ -89,7 +89,7 @@ export default function HeroSection() {
                     <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                         <Link
                             href="/add-website"
-                            className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-[#F97316] px-6 py-4 text-sm font-bold text-white shadow-[0_0_30px_rgba(249,115,22,0.24)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C] hover:shadow-[0_0_42px_rgba(249,115,22,0.38)]"
+                            className="group inline-flex items-center text-center justify-center gap-2 rounded-2xl bg-[#F97316] px-6 py-4 text-sm font-bold text-white shadow-[0_0_30px_rgba(249,115,22,0.24)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#EA580C] hover:shadow-[0_0_42px_rgba(249,115,22,0.38)]"
                         >
                             <Rocket className="h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                             List Your Website — It&apos;s Free
@@ -111,8 +111,8 @@ export default function HeroSection() {
 
                             return (
                                 <div key={item.label} className="ry-stat-card group">
-                                    <div className="ry-stat-card-inner">
-                                        <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#161F2A] transition-all duration-300 group-hover:bg-[#F97316]">
+                                    <div className="ry-stat-card-inner flex-center sm:block">
+                                        <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#161F2A] transition-all duration-300 group-hover:bg-[#F97316] border border-[#F97316]/20">
                                             <Icon className="h-5 w-5 text-[#F97316] transition-all duration-300 group-hover:text-white" />
                                         </div>
 
@@ -133,7 +133,7 @@ export default function HeroSection() {
                
                 <div className="relative z-10 hidden lg:flex justify-end">
                     <Image
-                        src="/ui_assets/herosaction_right.png"
+                        src="/ui_assets/main_right.webp"
                         alt="RewardYield hero visual"
                         width={760}
                         height={560}

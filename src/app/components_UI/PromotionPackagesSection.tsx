@@ -17,47 +17,51 @@ const packages = [
     name: "Starter",
     label: "Free",
     tag: "Honest & Simple",
-    description: "List your website at no cost and become visible inside the RewardYield directory.",
+    description: "Establish your presence. Get discovered by active users browsing the RewardYield ecosystem.",
     features: [
-      "Basic listing in the directory",
-      "Visible to all users",
-      "Community reviews & ratings included",
+      "Standard Directory Listing",
+      "Basic Profile Visibility",
+      "❌ Priority Explore Page Placement",
+      "❌ Dedicated Campaign Support",
+      "❌ Main Homepage Featured Spot",
+      // "Community reviews & ratings included",
     ],
     cta: "Get Started — It’s Free",
     href: "/add-website",
   },
   {
-    type: "prime",
+    type: "nebula",
     icon: Star,
-    name: "Prime",
+    name: "Nebula",
     label: "9 Slots Only",
     tag: "Most Popular",
-    description: "The perfect balance of visibility and value for growing crypto websites.",
+    description: "Accelerate your growth. High-impact placement designed to multiply your daily traffic & build brand authenticity.",
     features: [
-      "Below VIP on the explore page",
-      "Auto-scroll slider placement",
-      "30-day campaign duration",
-      "Priority support",
+      "Enhanced Directory Listing",
+      "High-Visibility Profile",
+      "Priority Explore Page Placement",
+      "Moderate Campaign Support",
+      "❌ Main Homepage Featured Spot",
     ],
-    cta: "Boost with Prime",
-    href: "/prime-promotion",
+    cta: "Boost with Nebula",
+    href: "/nebula-promotion",
   },
   {
-    type: "vip",
+    type: "supernova",
     icon: Crown,
-    name: "VIP",
+    name: "Supernova",
     label: "Only 3 Slots",
     tag: "Best Value",
-    description: "The ultimate exposure package for serious website owners who want top visibility.",
+    description: "Maximum market dominance. Unrivaled exposure across the entire platform for elite projects.",
     features: [
-      "Top of homepage",
-      "Top of explore page",
-      "30-day campaign duration",
-      "Dedicated account manager",
-      "Exclusive VIP badge on your listing",
+      "Premium Directory Listing",
+      "Maximum Profile Visibility",
+      "Top-Tier Explore Page Placement",
+      "Dedicated Campaign Support",
+      "Main Homepage Featured Spot",
     ],
-    cta: "Go VIP Now",
-    href: "/vip-promotion",
+    cta: "Go Supernova Now",
+    href: "/supernova-promotion",
   },
 ];
 
@@ -88,29 +92,29 @@ export default function PromotionPackagesSection() {
         <div className="mt-11 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {packages.map((item) => {
             const Icon = item.icon;
-            const isPrime = item.type === "prime";
-            const isVip = item.type === "vip";
+            const isNebula = item.type === "nebula";
+            const isSupernova = item.type === "supernova";
             const isFree = item.type === "free";
 
             return (
               <div
                 key={item.name}
                 className={`ry-package-card group ${
-                  isPrime ? "ry-package-card--prime" : ""
-                } ${isVip ? "ry-package-card--vip" : ""} ${
+                  isNebula ? "ry-package-card--nebula" : ""
+                } ${isSupernova ? "ry-package-card--supernova" : ""} ${
                   isFree ? "ry-package-card--free" : ""
                 }`}
               >
                 <div className="ry-package-card-inner">
-                  {(isPrime || isVip) && (
+                  {(isNebula || isSupernova) && (
                     <div
                       className={`absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold ${
-                        isVip
+                        isSupernova
                           ? "border border-[#F97316]/30 bg-[#F97316]/15 text-[#F97316]"
                           : "border border-[#22C55E]/25 bg-[#22C55E]/10 text-[#22C55E]"
                       }`}
                     >
-                      {isVip ? (
+                      {isSupernova ? (
                         <Sparkles className="h-3.5 w-3.5" />
                       ) : (
                         <Flame className="h-3.5 w-3.5" />
@@ -122,16 +126,16 @@ export default function PromotionPackagesSection() {
                   <div className="flex items-start gap-4">
                     <div
                       className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border bg-[#161F2A] transition-all duration-300 ${
-                        isVip
+                        isSupernova
                           ? "border-[#F97316]/30 group-hover:bg-[#F97316]"
-                          : isPrime
+                          : isNebula
                           ? "border-[#22C55E]/25 group-hover:bg-[#22C55E]"
                           : "border-white/10 group-hover:border-[#F97316]/40"
                       }`}
                     >
                       <Icon
                         className={`h-6 w-6 transition-all duration-300 ${
-                          isPrime
+                          isNebula
                             ? "text-[#22C55E] group-hover:text-white"
                             : "text-[#F97316] group-hover:text-white"
                         }`}

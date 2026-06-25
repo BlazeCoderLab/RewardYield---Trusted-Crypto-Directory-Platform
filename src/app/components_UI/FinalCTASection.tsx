@@ -127,7 +127,7 @@ export default function FinalCTASection() {
                                 </div>
 
                                 {/* Stats */}
-                                <div className="mt-5 grid grid-cols-3 gap-3">
+                                <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-3">
                                     <div className="rounded-2xl border border-white/10 bg-[#111827] p-4 text-center">
                                         <p className="font-[family:var(--font-space-grotesk)] text-2xl font-black leading-none text-white">
                                             1k+
@@ -143,7 +143,7 @@ export default function FinalCTASection() {
                                     </div>
 
                                     <div className="rounded-2xl border border-white/10 bg-[#111827] p-4 text-center">
-                                        <p className="font-[family:var(--font-space-grotesk)] text-2xl font-black leading-none text-[#22C55E]">
+                                        <p className="font-(--font-space-grotesk) text-2xl font-black leading-none text-[#22C55E]">
                                             24/7
                                         </p>
                                         <p className="mt-2 text-xs text-[#CBD5E1]">Access</p>

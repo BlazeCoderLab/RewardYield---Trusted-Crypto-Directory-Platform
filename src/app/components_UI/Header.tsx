@@ -67,7 +67,7 @@ export default function Header() {
           <Link href="/" className="flex shrink-0 items-center gap-3">
             
             <Image
-             src="/logo/rewardyield-logo.png"
+             src="/logo/logo.svg"
               alt="RewardYield"
               width={190}
               height={46}
@@ -171,7 +171,7 @@ export default function Header() {
             className="flex items-center gap-2"
           >
             <Image
-              src="/logo/rewardyield-logo.png"
+              src="/logo/logo.svg"
               alt="RewardYield"
               width={160}
               height={42}

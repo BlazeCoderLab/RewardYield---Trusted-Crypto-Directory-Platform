@@ -18,8 +18,8 @@ const quickLinks = [
 
 const ownerLinks = [
   { label: "Add Your Website", href: "/add-website" },
-  { label: "VIP Promotion", href: "/vip-promotion" },
-  { label: "Prime Promotion", href: "/prime-promotion" },
+  { label: "Supernova Promotion", href: "/supernova-promotion" },
+  { label: "Nebula Promotion", href: "/nebula-promotion" },
   { label: "Banner Ads", href: "/banner-ads" },
 ];
 
@@ -47,7 +47,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="inline-flex items-center">
               <Image
-                src="/logo/rewardyield-logo.png"
+                src="/logo/logo.svg"
                 alt="RewardYield Logo"
                 width={210}
                 height={54}
@@ -140,7 +140,7 @@ export default function Footer() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={item.label}
-                    className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-[#111827] text-[#CBD5E1] transition-all duration-300 hover:border-[#F97316]/45 hover:bg-[#161F2A] hover:text-[#F97316]"
+                    className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-[#111827] text-[#CBD5E1] transition-all duration-300 hover:border-[#F97316]/45 hover:bg-[#161F2A] hover:text-[#F97316]"
                   >
                     {Icon ? (
                       <Icon className="h-5 w-5" />
@@ -154,7 +154,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-9 flex flex-col gap-4 border-t border-white/10 pt-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-9 flex flex-col gap-4 border-t border-white/10 pt-5 sm:flex-row items-center sm:justify-between">
           <p className="text-sm text-[#CBD5E1]">
             © {currentYear}{" "}
             <span className="font-semibold text-white">RewardYield</span>. All

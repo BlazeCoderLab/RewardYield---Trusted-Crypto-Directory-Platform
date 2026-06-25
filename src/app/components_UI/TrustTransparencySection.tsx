@@ -25,7 +25,7 @@ const trustPillars = [
     {
         icon: Scale,
         title: "Fair & Transparent",
-        text: "VIP and Prime slots are limited and first-come, first-served. No bidding wars or hidden auctions.",
+        text: "Supernova and Nebula slots are limited and first-come, first-served. No bidding wars or hidden auctions.",
         accent: "orange",
     },
     {
@@ -80,11 +80,11 @@ export default function TrustTransparencySection() {
                                 to make discovery safer.
                             </p>
 
-                            <div className="mt-6 grid grid-cols-3 gap-3">
+                            <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-3">
                                 {proofItems.map((item) => (
                                     <div
                                         key={item.label}
-                                        className="rounded-2xl border border-white/10 bg-[#0B0F14] p-3"
+                                        className="rounded-2xl border border-white/10 bg-[#0B0F14] py-3 px-4"
                                     >
                                         <p className="font-[family:var(--font-space-grotesk)] text-lg font-black text-white sm:text-xl">
                                             {item.value}

@@ -238,12 +238,12 @@ h6 {
   transition: opacity 0.32s ease;
 }
 
-.ry-package-card--prime::before,
-.ry-package-card--vip::before {
+.ry-package-card--nebula::before,
+.ry-package-card--supernova::before {
   animation: ry-package-spin 12s linear infinite;
 }
 
-.ry-package-card--prime::before {
+.ry-package-card--nebula::before {
   background: conic-gradient(
     from 0deg,
     transparent 0deg,
@@ -256,7 +256,7 @@ h6 {
   opacity: 0.38;
 }
 
-.ry-package-card--vip::before {
+.ry-package-card--supernova::before {
   background: conic-gradient(
     from 0deg,
     transparent 0deg,
@@ -310,9 +310,25 @@ h6 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ry-package-card--prime::before,
-  .ry-package-card--vip::before {
+  .ry-package-card--nebula::before,
+  .ry-package-card--supernova::before {
     animation: none;
+  }
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+@media (min-width: 640px) {
+  .flex-center {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
   }
 }
 /* PromotionPackagesSection.tsx */

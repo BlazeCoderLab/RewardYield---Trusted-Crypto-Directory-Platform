@@ -31,7 +31,7 @@ const featuredWebsites = [
     tag: "Top Rated",
     rank: "#01",
     score: "98%",
-    logo: "/ui_assets/feature site/image.png",
+    logo: "/ui_assets/site-icon.png",
     href: "/websites/crypto-faucet-hub",
   },
   {
@@ -43,7 +43,7 @@ const featuredWebsites = [
     tag: "Trending",
     rank: "#02",
     score: "96%",
-    logo: "/ui_assets/feature site/image.png",
+    logo: "/ui_assets/site-icon.png",
     href: "/websites/airdrop-finder",
   },
   {
@@ -55,7 +55,7 @@ const featuredWebsites = [
     tag: "Verified",
     rank: "#03",
     score: "94%",
-    logo: "/ui_assets/feature site/image.png",
+    logo: "/ui_assets/site-icon.png",
     href: "/websites/earn-crypto-zone",
   },
   {
@@ -67,7 +67,7 @@ const featuredWebsites = [
     tag: "Popular",
     rank: "#04",
     score: "92%",
-    logo: "/ui_assets/feature site/image.png",
+    logo: "/ui_assets/site-icon.png",
     href: "/websites/shortlink-pay",
   },
   {
@@ -79,7 +79,7 @@ const featuredWebsites = [
     tag: "Community Pick",
     rank: "#05",
     score: "90%",
-    logo: "/ui_assets/feature site/image.png",
+    logo: "/ui_assets/site-icon.png",
     href: "/websites/view2earn",
   },
 ];
